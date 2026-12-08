@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<IntegrationService uuid="00a81971-ae2e-4c41-9899-981c7f5bfa9c">
+		<InternalInfo>
+			<xr:GeneratedType name="IntegrationServiceManager.StatMatrixBus" category="Manager">
+				<xr:TypeId>84506628-4d11-4638-beaa-306d96b6ee67</xr:TypeId>
+				<xr:ValueId>b3343f70-bd7e-4b73-9ef5-ce199ee30808</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>StatMatrixBus</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Stat matrix bus</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>Сервис интеграции Stat Matrix Bus</Comment>
+			<ExternalIntegrationServiceAddress>http://1c-srv-sh:9090/applications/statmatrixbus</ExternalIntegrationServiceAddress>
+		</Properties>
+		<ChildObjects>
+			<IntegrationServiceChannel uuid="e4257527-a25c-4b97-a194-d02c8500a3c5">
+				<InternalInfo>
+					<xr:GeneratedType name="IntegrationServiceChannelManager.StatMatrixBus.Основной_ПроцессИнтеграции1_Канал1СНазначение_Stat" category="Manager">
+						<xr:TypeId>f3e715fd-a654-48d6-8d61-1ea5052f8032</xr:TypeId>
+						<xr:ValueId>66950578-ae54-427c-8c2d-aa6957c5e7a2</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Основной_ПроцессИнтеграции1_Канал1СНазначение_Stat</Name>
+					<Synonym/>
+					<Comment>Канал1СНазначение_Stat</Comment>
+					<ExternalIntegrationServiceChannelName>Основной::ПроцессИнтеграции1.Канал1СНазначение_Stat</ExternalIntegrationServiceChannelName>
+					<MessageDirection>Receive</MessageDirection>
+					<ReceiveMessageProcessing>Основной_ПроцессИнтеграции1_Канал1СНазначение_StatОбработкаПолученияСообщения</ReceiveMessageProcessing>
+					<Transactioned>true</Transactioned>
+				</Properties>
+			</IntegrationServiceChannel>
+			<IntegrationServiceChannel uuid="b894c983-2ce0-40ae-9031-1da841dfbefb">
+				<InternalInfo>
+					<xr:GeneratedType name="IntegrationServiceChannelManager.StatMatrixBus.Основной_ПроцессИнтеграции1_Канал1СИсточник_Stat" category="Manager">
+						<xr:TypeId>faafed0d-41af-4cd6-b5ab-314679038e48</xr:TypeId>
+						<xr:ValueId>93044049-951c-492b-932d-4f43a5ddf30c</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Основной_ПроцессИнтеграции1_Канал1СИсточник_Stat</Name>
+					<Synonym/>
+					<Comment>Канал1СИсточник_Stat</Comment>
+					<ExternalIntegrationServiceChannelName>Основной::ПроцессИнтеграции1.Канал1СИсточник_Stat</ExternalIntegrationServiceChannelName>
+					<MessageDirection>Send</MessageDirection>
+					<ReceiveMessageProcessing/>
+					<Transactioned>true</Transactioned>
+				</Properties>
+			</IntegrationServiceChannel>
+		</ChildObjects>
+	</IntegrationService>
+</MetaDataObject>
