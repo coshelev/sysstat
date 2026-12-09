@@ -106,7 +106,7 @@
 							</Synonym>
 							<Comment/>
 							<HTTPMethod>POST</HTTPMethod>
-							<Handler>ШаблонДляПроизвольныхДанныхPOSTМетод1</Handler>
+							<Handler>anypost</Handler>
 						</Properties>
 					</Method>
 				</ChildObjects>
