@@ -17,13 +17,8 @@
 		<ChildObjects>
 			<URLTemplate uuid="4367e2e7-25bf-45dd-a002-821832ac01f4">
 				<Properties>
-					<Name>ШаблонURL1</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>HTTP - сервис интернет заявок УАЗ и Chery</v8:content>
-						</v8:item>
-					</Synonym>
+					<Name>callback</Name>
+					<Synonym/>
 					<Comment>Используется для интернет заявок с сайтов УАЗ (вызов вписан в файл www/uaz-luidor.ru/assets/components/uaz/request.php) и сайта chery-luidor.ru (вызов вписан в файл www/motor-luidor/coshelev_chery.php). А также заявок с webjack</Comment>
 					<Template>/callback/v1</Template>
 				</Properties>
@@ -39,14 +34,14 @@
 							</Synonym>
 							<Comment>Обработка POST-запроса интернет-заявки на обратный звонок</Comment>
 							<HTTPMethod>POST</HTTPMethod>
-							<Handler>ШаблонURL1Метод1</Handler>
+							<Handler>callback</Handler>
 						</Properties>
 					</Method>
 				</ChildObjects>
 			</URLTemplate>
 			<URLTemplate uuid="0d1c3e72-d29f-45d8-8479-db63f9ea2175">
 				<Properties>
-					<Name>Test</Name>
+					<Name>test</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -68,7 +63,7 @@
 							</Synonym>
 							<Comment/>
 							<HTTPMethod>GET</HTTPMethod>
-							<Handler>ШаблонURL2Метод1</Handler>
+							<Handler>TestDoGet</Handler>
 						</Properties>
 					</Method>
 					<Method uuid="70167894-1998-4033-af7a-150136ec7182">
@@ -89,7 +84,7 @@
 			</URLTemplate>
 			<URLTemplate uuid="8993a819-9e4e-47d8-8547-7dbfcb375130">
 				<Properties>
-					<Name>ШаблонДляПроизвольныхДанныхPOST</Name>
+					<Name>anypost</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>

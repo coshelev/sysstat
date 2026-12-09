@@ -27,7 +27,7 @@
 		<Metadata name="CommonModule.Регламенты.Module" id="b241554a-6c8d-41c4-9239-5ef88e01148c.0" configVersion="73f69734358df045ba8bb744fcbec65900000000"/>
 		<Metadata name="CommonModule.ШинаStatMatrixBus" id="d5344857-e817-4b27-89f0-75dda5b605ff" configVersion="04ee46bee42da949a99985ebba08f1fa00000000"/>
 		<Metadata name="CommonModule.ШинаStatMatrixBus.Module" id="d5344857-e817-4b27-89f0-75dda5b605ff.0" configVersion="e1e2f9399e5452409a914455c175e36400000000"/>
-		<Metadata name="Configuration.sys_stat" id="bb4bbc5f-2d90-4d3d-a403-a135f470b656" configVersion="4fa273b2da9f68499eea5c743f2d9bee00000000"/>
+		<Metadata name="Configuration.sys_stat" id="bb4bbc5f-2d90-4d3d-a403-a135f470b656" configVersion="73b9931310eb834ca91a81799f59a8a600000000"/>
 		<Metadata name="HTTPService.jsonRest" id="e10acb57-e026-4ad5-b1d0-7448efbae55e" configVersion="fbe2175082bd664298603edfe028e5b700000000">
 			<Metadata name="HTTPService.jsonRest.URLTemplate.ПланПоЦелевомуТрафику.Method.Get" id="03028856-7dfa-4719-bf48-e9a783ab4ca6"/>
 			<Metadata name="HTTPService.jsonRest.URLTemplate.ШаблонURL2.Method.SalesDocs" id="44c83a88-bc3b-41e9-a58e-a14ab497dc0a"/>
@@ -37,25 +37,25 @@
 			<Metadata name="HTTPService.jsonRest.URLTemplate.ШаблонURL2" id="a83a7023-be41-4376-b672-b17a8b4fc4f4"/>
 		</Metadata>
 		<Metadata name="HTTPService.jsonRest.Module" id="e10acb57-e026-4ad5-b1d0-7448efbae55e.0" configVersion="65ef5ca0536b3143968dcb4a9b02814d00000000"/>
-		<Metadata name="HTTPService.Вэбхуки" id="86f97b88-246c-49d1-9d02-05948440af01" configVersion="371269960003dd4d984f78b7306a9cdd00000000">
+		<Metadata name="HTTPService.Вэбхуки" id="86f97b88-246c-49d1-9d02-05948440af01" configVersion="afc29cfe1b36bd488b639bd12409343a00000000">
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Autoru.Method.DoPost" id="06874418-95b7-484a-a72b-6af5ffd13977"/>
-			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Test" id="0d1c3e72-d29f-45d8-8479-db63f9ea2175"/>
+			<Metadata name="HTTPService.Вэбхуки.URLTemplate.test" id="0d1c3e72-d29f-45d8-8479-db63f9ea2175"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertCheboksary.Method.DoPost" id="0fb51ab1-e3e0-4a28-ad21-d7ca71bd6ff4"/>
-			<Metadata name="HTTPService.Вэбхуки.URLTemplate.ШаблонURL1.Method.DoPost" id="13ed2790-e20c-436e-8cab-1ff23e15fb5e"/>
+			<Metadata name="HTTPService.Вэбхуки.URLTemplate.callback.Method.DoPost" id="13ed2790-e20c-436e-8cab-1ff23e15fb5e"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertKrasnodar.Method.DoPost" id="1aa88739-ade7-4cb1-acbc-93c7cb34cf11"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertNN.Method.DoPost" id="1c34beb5-b080-4c43-a367-ed2f4040184c"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Bitrix" id="29452d0f-351d-44bd-ace5-746365031a95"/>
-			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Test.Method.DoGet" id="2c779305-0d97-4c11-91fe-ad164dbaf375"/>
+			<Metadata name="HTTPService.Вэбхуки.URLTemplate.test.Method.DoGet" id="2c779305-0d97-4c11-91fe-ad164dbaf375"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Jivo.Method.DoPost" id="2e37d59b-c1c3-4a2e-854f-51823d378ce6"/>
-			<Metadata name="HTTPService.Вэбхуки.URLTemplate.ШаблонURL1" id="4367e2e7-25bf-45dd-a002-821832ac01f4"/>
+			<Metadata name="HTTPService.Вэбхуки.URLTemplate.callback" id="4367e2e7-25bf-45dd-a002-821832ac01f4"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Avito" id="4a519164-0ca1-4b6e-b8a6-91dea6c7e2b8"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.jsonrpc" id="4f54e2ed-53fc-4e51-80f9-e5dd9798e842"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertCheboksary" id="522df269-f7c7-4e27-af16-3ee16082bcd4"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Avito.Method.DoPost" id="5780e8da-6ca5-4098-bbd8-ba3fa718437d"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Autoru" id="663b8213-fd96-4387-a5f8-3004463eefc6"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Bitrix.Method.DoPost" id="6d7dfc58-a959-4284-a17d-996d8b88605e"/>
-			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Test.Method.DoPost" id="70167894-1998-4033-af7a-150136ec7182"/>
-			<Metadata name="HTTPService.Вэбхуки.URLTemplate.ШаблонДляПроизвольныхДанныхPOST" id="8993a819-9e4e-47d8-8547-7dbfcb375130"/>
+			<Metadata name="HTTPService.Вэбхуки.URLTemplate.test.Method.DoPost" id="70167894-1998-4033-af7a-150136ec7182"/>
+			<Metadata name="HTTPService.Вэбхуки.URLTemplate.anypost" id="8993a819-9e4e-47d8-8547-7dbfcb375130"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertNN" id="8c803cae-e0f7-4115-a7b7-f4ac66e42d40"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertKrasnodar" id="8f9f761c-0cfd-4bc4-9c9b-b846c5206c55"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.TelegramBot" id="973d33dd-db2e-4e68-a497-e01f6fbd9ad7"/>
@@ -63,12 +63,12 @@
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertUfa.Method.DoPost" id="a83c3deb-89b8-4668-a1ad-325f76b3d0d7"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertUfa" id="aac2867c-2b10-40f6-b07f-818bb324682b"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.jsonrpc.Method.DoPost" id="beeaa6ff-feb0-4bc8-830a-cdbb1fc907d1"/>
-			<Metadata name="HTTPService.Вэбхуки.URLTemplate.ШаблонДляПроизвольныхДанныхPOST.Method.DoPost" id="c185fd61-7415-4f5f-9cd0-f413f60e0184"/>
+			<Metadata name="HTTPService.Вэбхуки.URLTemplate.anypost.Method.DoPost" id="c185fd61-7415-4f5f-9cd0-f413f60e0184"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertChelyabinsk" id="d26f2be0-6f48-4b4f-8741-fe9c6494f3f0"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertChelyabinsk.Method.DoPost" id="df559582-d296-4d35-ab17-9af2c4a13968"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Jivo" id="e039668c-ff8f-4a49-9f3a-001a406e665e"/>
 		</Metadata>
-		<Metadata name="HTTPService.Вэбхуки.Module" id="86f97b88-246c-49d1-9d02-05948440af01.0" configVersion="b54bfaed69e9354f988ccb6398711dfa00000000"/>
+		<Metadata name="HTTPService.Вэбхуки.Module" id="86f97b88-246c-49d1-9d02-05948440af01.0" configVersion="175d1ea588a6b14ebffc55787d88ab1c00000000"/>
 		<Metadata name="InformationRegister.Autoru" id="ee8ff48e-3f40-443b-8ea5-8447be1e76a8" configVersion="ffee02ee3a9c91479aed79fccd941f9900000000">
 			<Metadata name="InformationRegister.Autoru.Resource._processed" id="047d0d02-d86b-4e37-813d-bbeba9d58642"/>
 			<Metadata name="InformationRegister.Autoru.Attribute._originalMessage" id="0509e358-65da-416f-a047-b78a15ae0005"/>
@@ -85,6 +85,9 @@
 			<Metadata name="InformationRegister.Avito.Resource._acceptedDate" id="d82f399f-a884-41af-8147-6374505b8123"/>
 			<Metadata name="InformationRegister.Avito.Dimension._id" id="ff8a0f85-a964-4997-898c-32dd2325b6c0"/>
 		</Metadata>
+		<Metadata name="InformationRegister.Avito.Help" id="359e6b53-6ef2-4b07-bba2-b3d40579a705.0" configVersion="1d77c0b13123cd4988a5f5ae06ba3bb800000000"/>
+		<Metadata name="InformationRegister.Avito.ManagerModule" id="359e6b53-6ef2-4b07-bba2-b3d40579a705.2" configVersion="68016e876117ff44bbe45558af871dd400000000"/>
+		<Metadata name="InformationRegister.Avito.RecordSetModule" id="359e6b53-6ef2-4b07-bba2-b3d40579a705.1" configVersion="a69e8d88fcd2b440a2a1e1c3d53da6b200000000"/>
 		<Metadata name="InformationRegister.Bitrix" id="d3ec15c5-0179-4eac-b8bc-1a5c436d8f12" configVersion="03f140fa7ab0c5438319d012383a597900000000">
 			<Metadata name="InformationRegister.Bitrix.Resource._acceptedDate" id="0093e0b3-013e-4e95-8312-0670c4a83c8a"/>
 			<Metadata name="InformationRegister.Bitrix.Resource._processedDate" id="65b94eaf-c072-4a30-a35c-d90f387cbd36"/>
@@ -92,6 +95,10 @@
 			<Metadata name="InformationRegister.Bitrix.Attribute._message" id="b5b23bd4-22f3-4565-867f-245e5aa7f3a5"/>
 			<Metadata name="InformationRegister.Bitrix.Dimension._id" id="ce0a5202-4448-488a-968c-1034c79a4770"/>
 		</Metadata>
+		<Metadata name="InformationRegister.Bitrix.AdditionalIndexes" id="d3ec15c5-0179-4eac-b8bc-1a5c436d8f12.3" configVersion="e7f0d2eaabbfa3448b888e12e5831c2000000000"/>
+		<Metadata name="InformationRegister.Bitrix.Help" id="d3ec15c5-0179-4eac-b8bc-1a5c436d8f12.0" configVersion="9f8b35ea652e804eaee9a8c5f9b4910700000000"/>
+		<Metadata name="InformationRegister.Bitrix.ManagerModule" id="d3ec15c5-0179-4eac-b8bc-1a5c436d8f12.2" configVersion="d872360c112ce343aff713b6832cc01e00000000"/>
+		<Metadata name="InformationRegister.Bitrix.RecordSetModule" id="d3ec15c5-0179-4eac-b8bc-1a5c436d8f12.1" configVersion="86c8a1a71fa2c440a3c1e51b6510867900000000"/>
 		<Metadata name="InformationRegister.Jivo" id="13d10fa4-d923-4452-a14e-325b96c9ad2d" configVersion="023893b0f630744c9816a711dcf51e8400000000">
 			<Metadata name="InformationRegister.Jivo.Dimension._id" id="3d8b940a-7976-4492-a0be-fe8daa058b40"/>
 			<Metadata name="InformationRegister.Jivo.Attribute._message" id="4d209bda-d35a-4ee1-bf87-f8f672ba7f41"/>
@@ -99,6 +106,10 @@
 			<Metadata name="InformationRegister.Jivo.Resource._processedDate" id="b0091251-1003-44de-9e00-8513711d75d8"/>
 			<Metadata name="InformationRegister.Jivo.Resource._acceptedDate" id="f51fb4dc-d5db-45b4-a0fb-d75912c795ef"/>
 		</Metadata>
+		<Metadata name="InformationRegister.Jivo.AdditionalIndexes" id="13d10fa4-d923-4452-a14e-325b96c9ad2d.3" configVersion="3a0836fc6ef87b4e99554b7efcf0e04b00000000"/>
+		<Metadata name="InformationRegister.Jivo.Help" id="13d10fa4-d923-4452-a14e-325b96c9ad2d.0" configVersion="e688a26d55c88040beb6dbd35a6cc2bd00000000"/>
+		<Metadata name="InformationRegister.Jivo.ManagerModule" id="13d10fa4-d923-4452-a14e-325b96c9ad2d.2" configVersion="b222eab0ff8e0541b1f789a1a639448100000000"/>
+		<Metadata name="InformationRegister.Jivo.RecordSetModule" id="13d10fa4-d923-4452-a14e-325b96c9ad2d.1" configVersion="4b59b8f464a1cc4ebce52366250a950c00000000"/>
 		<Metadata name="InformationRegister.ИнтернетЗаявки" id="c4766088-deac-4a9c-9cae-f8d1ad3ef0d6" configVersion="1154ef9c5adedd4f85ec027c6554420a00000000">
 			<Metadata name="InformationRegister.ИнтернетЗаявки.Attribute.ОтносительныйURL" id="05f4365b-6e3f-4ccc-ae79-442431412f50"/>
 			<Metadata name="InformationRegister.ИнтернетЗаявки.Dimension.Ид" id="2b28859a-746b-4c07-9e78-3430e3361a65"/>
