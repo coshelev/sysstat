@@ -37,7 +37,7 @@
 			<Metadata name="HTTPService.jsonRest.URLTemplate.ШаблонURL2" id="a83a7023-be41-4376-b672-b17a8b4fc4f4"/>
 		</Metadata>
 		<Metadata name="HTTPService.jsonRest.Module" id="e10acb57-e026-4ad5-b1d0-7448efbae55e.0" configVersion="65ef5ca0536b3143968dcb4a9b02814d00000000"/>
-		<Metadata name="HTTPService.Вэбхуки" id="86f97b88-246c-49d1-9d02-05948440af01" configVersion="8794827a3c69a440bd95ba23ac42801400000000">
+		<Metadata name="HTTPService.Вэбхуки" id="86f97b88-246c-49d1-9d02-05948440af01" configVersion="8c0b1d291838f64199153e25512a204900000000">
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Autoru.Method.DoPost" id="06874418-95b7-484a-a72b-6af5ffd13977"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.test" id="0d1c3e72-d29f-45d8-8479-db63f9ea2175"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertCheboksary.Method.DoPost" id="0fb51ab1-e3e0-4a28-ad21-d7ca71bd6ff4"/>
@@ -68,7 +68,7 @@
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.AutoruExpertChelyabinsk.Method.DoPost" id="df559582-d296-4d35-ab17-9af2c4a13968"/>
 			<Metadata name="HTTPService.Вэбхуки.URLTemplate.Jivo" id="e039668c-ff8f-4a49-9f3a-001a406e665e"/>
 		</Metadata>
-		<Metadata name="HTTPService.Вэбхуки.Module" id="86f97b88-246c-49d1-9d02-05948440af01.0" configVersion="79f31a3d7bebc24b84c91ffb68fc23f100000000"/>
+		<Metadata name="HTTPService.Вэбхуки.Module" id="86f97b88-246c-49d1-9d02-05948440af01.0" configVersion="6c6d83640aeedb4195a29efd72e7fae700000000"/>
 		<Metadata name="InformationRegister.Autoru" id="ee8ff48e-3f40-443b-8ea5-8447be1e76a8" configVersion="ffee02ee3a9c91479aed79fccd941f9900000000">
 			<Metadata name="InformationRegister.Autoru.Resource._processed" id="047d0d02-d86b-4e37-813d-bbeba9d58642"/>
 			<Metadata name="InformationRegister.Autoru.Attribute._originalMessage" id="0509e358-65da-416f-a047-b78a15ae0005"/>
